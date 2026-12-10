@@ -32,7 +32,7 @@ defmodule Ravasta.MixProject do
   defp package do
     [
       licenses: ["MIT"],
-      links: %{"GitHub" => @source_url},
+      links: %{"GitHub" => @source_url, "Website" => "https://ravasta.com", "Docs" => "https://docs.ravasta.com/sdks"},
       files: ~w(lib mix.exs README.md LICENSE .formatter.exs)
     ]
   end
