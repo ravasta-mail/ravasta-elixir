@@ -1,0 +1,9 @@
+/_build/
+/deps/
+/doc/
+/cover/
+erl_crash.dump
+*.ez
+ravasta-*.tar
+/tmp/
+mix.lock.bak
